@@ -1,4 +1,4 @@
-﻿namespace SistemaMecanica_GOS
+﻿namespace WinFormsApp1
 {
     partial class frmLogin
     {
@@ -28,78 +28,94 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmLogin));
-            btnEntrar = new Button();
-            lbLogin = new Label();
+            Label lblTitulo;
+            Label lblUser;
+            Label lblSenha;
+            txbUser = new TextBox();
+            txbSenha = new TextBox();
+            button1 = new Button();
+            lblTitulo = new Label();
+            lblUser = new Label();
             lblSenha = new Label();
-            txtSenha = new TextBox();
-            txtLogin = new TextBox();
             SuspendLayout();
             // 
-            // btnEntrar
+            // lblTitulo
             // 
-            btnEntrar.Font = new Font("Segoe UI", 20.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            btnEntrar.Location = new Point(191, 357);
-            btnEntrar.Name = "btnEntrar";
-            btnEntrar.Size = new Size(197, 50);
-            btnEntrar.TabIndex = 0;
-            btnEntrar.Text = "Entrar";
-            btnEntrar.UseVisualStyleBackColor = true;
-            btnEntrar.Click += btnEntrar_Click;
+            lblTitulo.AutoSize = true;
+            lblTitulo.BackColor = Color.Transparent;
+            lblTitulo.Font = new Font("Segoe UI", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblTitulo.ForeColor = SystemColors.Control;
+            lblTitulo.Location = new Point(65, 43);
+            lblTitulo.Name = "lblTitulo";
+            lblTitulo.Size = new Size(312, 50);
+            lblTitulo.TabIndex = 0;
+            lblTitulo.Text = "Acesse o sistema";
             // 
-            // lbLogin
+            // lblUser
             // 
-            lbLogin.AutoSize = true;
-            lbLogin.BackColor = Color.Transparent;
-            lbLogin.Font = new Font("Segoe UI", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lbLogin.ForeColor = Color.Black;
-            lbLogin.Location = new Point(96, 121);
-            lbLogin.Name = "lbLogin";
-            lbLogin.Size = new Size(120, 50);
-            lbLogin.TabIndex = 1;
-            lbLogin.Text = "Login";
+            lblUser.AutoSize = true;
+            lblUser.BackColor = Color.Transparent;
+            lblUser.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblUser.ForeColor = SystemColors.Control;
+            lblUser.Location = new Point(87, 154);
+            lblUser.Name = "lblUser";
+            lblUser.Size = new Size(75, 37);
+            lblUser.TabIndex = 2;
+            lblUser.Text = "User";
             // 
             // lblSenha
             // 
             lblSenha.AutoSize = true;
             lblSenha.BackColor = Color.Transparent;
-            lblSenha.Font = new Font("Segoe UI", 27.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblSenha.ForeColor = SystemColors.ControlText;
-            lblSenha.Location = new Point(96, 218);
+            lblSenha.Font = new Font("Segoe UI", 20.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            lblSenha.ForeColor = SystemColors.Control;
+            lblSenha.Location = new Point(88, 231);
             lblSenha.Name = "lblSenha";
-            lblSenha.Size = new Size(127, 50);
-            lblSenha.TabIndex = 3;
+            lblSenha.Size = new Size(94, 37);
+            lblSenha.TabIndex = 4;
             lblSenha.Text = "Senha";
             // 
-            // txtSenha
+            // txbUser
             // 
-            txtSenha.Font = new Font("Segoe UI", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtSenha.Location = new Point(229, 233);
-            txtSenha.Name = "txtSenha";
-            txtSenha.Size = new Size(235, 35);
-            txtSenha.TabIndex = 4;
+            txbUser.Font = new Font("Segoe UI", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            txbUser.Location = new Point(199, 155);
+            txbUser.Name = "txbUser";
+            txbUser.Size = new Size(159, 39);
+            txbUser.TabIndex = 1;
             // 
-            // txtLogin
+            // txbSenha
             // 
-            txtLogin.Font = new Font("Segoe UI", 15.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            txtLogin.Location = new Point(229, 136);
-            txtLogin.Name = "txtLogin";
-            txtLogin.Size = new Size(235, 35);
-            txtLogin.TabIndex = 5;
+            txbSenha.Font = new Font("Segoe UI", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            txbSenha.Location = new Point(200, 232);
+            txbSenha.Name = "txbSenha";
+            txbSenha.PasswordChar = '*';
+            txbSenha.Size = new Size(159, 39);
+            txbSenha.TabIndex = 3;
+            // 
+            // button1
+            // 
+            button1.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            button1.Location = new Point(88, 325);
+            button1.Name = "button1";
+            button1.Size = new Size(270, 44);
+            button1.TabIndex = 5;
+            button1.Text = "Entrar";
+            button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
             // 
             // frmLogin
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.SkyBlue;
-            BackgroundImage = (Image)resources.GetObject("$this.BackgroundImage");
+            BackgroundImage = Sistema.Properties.Resources.Fundo;
             BackgroundImageLayout = ImageLayout.Stretch;
-            ClientSize = new Size(578, 475);
-            Controls.Add(txtLogin);
-            Controls.Add(txtSenha);
+            ClientSize = new Size(446, 502);
+            Controls.Add(button1);
             Controls.Add(lblSenha);
-            Controls.Add(lbLogin);
-            Controls.Add(btnEntrar);
+            Controls.Add(txbSenha);
+            Controls.Add(lblUser);
+            Controls.Add(txbUser);
+            Controls.Add(lblTitulo);
             Name = "frmLogin";
             Text = "Form1";
             ResumeLayout(false);
@@ -108,10 +124,8 @@
 
         #endregion
 
-        private Button btnEntrar;
-        private Label lbLogin;
-        private Label lblSenha;
-        private TextBox txtSenha;
-        private TextBox txtLogin;
+        private TextBox txbUser;
+        private TextBox txbSenha;
+        private Button button1;
     }
 }

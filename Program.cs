@@ -1,4 +1,4 @@
-namespace SistemaMecanica_GOS
+namespace WinFormsApp1
 {
     internal static class Program
     {
